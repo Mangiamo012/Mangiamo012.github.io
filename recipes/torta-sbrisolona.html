@@ -2,10 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Torta Sbrisolona Recipe – Mangiamo</title>
 <meta name="description" content="Mantua&#x27;s crumbly almond cake, made with cornmeal and butter rubbed into big crumbs. It is never sliced: you break it into pieces with your hands.">
+<meta name="theme-color" content="#1B3A2F">
 <link rel="canonical" href="https://mangiamo012.github.io/recipes/torta-sbrisolona.html">
+<link rel="icon" href="../app/icon.png">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Torta Sbrisolona Recipe">
 <meta property="og:description" content="Mantua&#x27;s crumbly almond cake, made with cornmeal and butter rubbed into big crumbs. It is never sliced: you break it into pieces with your hands.">
@@ -23,9 +25,11 @@
  ],
  "author": {
   "@type": "Organization",
-  "name": "Mangiamo"
+  "name": "Mangiamo",
+  "url": "https://mangiamo012.github.io/"
  },
  "recipeCuisine": "Italian",
+ "recipeCategory": "Italian desserts",
  "recipeYield": "10 servings",
  "prepTime": "PT20M",
  "cookTime": "PT40M",
@@ -43,34 +47,42 @@
  "recipeInstructions": [
   {
    "@type": "HowToStep",
+   "position": 1,
    "text": "Heat the oven to 180°C (no fan). Butter the tin. Chop the almonds roughly, into big pieces."
   },
   {
    "@type": "HowToStep",
+   "position": 2,
    "text": "In the large bowl, mix the flour, cornmeal, sugar and salt. Stir in the almonds."
   },
   {
    "@type": "HowToStep",
+   "position": 3,
    "text": "Make a hollow in the middle. Add the egg yolks, the finely grated lemon zest and the butter in small pieces."
   },
   {
    "@type": "HowToStep",
+   "position": 4,
    "text": "Work everything with your fingertips until the mixture turns into big, uneven crumbs."
   },
   {
    "@type": "HowToStep",
+   "position": 5,
    "text": "Scatter the crumbs into the tin and level them gently, without pressing down."
   },
   {
    "@type": "HowToStep",
+   "position": 6,
    "text": "Bake."
   },
   {
    "@type": "HowToStep",
+   "position": 7,
    "text": "Let it cool completely in the tin before opening it."
   },
   {
    "@type": "HowToStep",
+   "position": 8,
    "text": "Put it on a serving plate and break it into pieces with your hands."
   }
  ],
@@ -82,89 +94,177 @@
 }
 </script>
 <style>
-  :root { --bg: #FBF7F0; --ink: #2B2A26; --green: #1B3A2F; --muted: #77766B; --line: #E7DFD2; --card: #FFFFFF; --accent: #C2462C; }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; }
-  main { max-width: 720px; margin: 0 auto; padding: 0 16px 64px; }
-  header { padding: 18px 0; font-family: Georgia, serif; font-size: 20px; color: var(--green); font-weight: bold; }
-  header a { text-decoration: none; color: inherit; }
-  .hero { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 16px; display: block; }
-  h1 { font-family: Georgia, serif; color: var(--green); font-size: 34px; line-height: 1.2; margin: 22px 0 6px; }
-  h2 { font-family: Georgia, serif; color: var(--green); font-size: 23px; margin: 34px 0 10px; }
-  .facts { color: var(--muted); font-size: 15px; margin: 0 0 10px; }
-  .muted { color: var(--muted); font-size: 15px; }
-  ul.ing { list-style: none; padding: 0; margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
-  ul.ing li { display: flex; justify-content: space-between; gap: 16px; padding: 11px 16px; border-top: 1px solid var(--line); }
-  ul.ing li:first-child { border-top: 0; }
-  .qty { font-weight: 600; white-space: nowrap; }
-  .note { display: block; color: var(--muted); font-size: 14px; }
-  ol.steps { padding-left: 24px; margin: 0; }
-  ol.steps li { margin: 0 0 16px; padding-left: 4px; }
-  .done, .tip { display: block; font-size: 15px; color: var(--muted); margin-top: 4px; }
-  .tip { color: var(--green); }
-  .app { margin: 36px 0 0; padding: 22px; border-radius: 16px; background: var(--green); color: #fff; }
-  .app h2 { color: #fff; margin: 0 0 6px; }
-  .app p { margin: 0 0 10px; }
-  .app .get { display: inline-block; margin-top: 4px; padding: 10px 18px; border-radius: 999px; background: #fff; color: var(--green); font-weight: 700; font-size: 15px; text-decoration: none; }
-  header { display: flex; justify-content: space-between; align-items: baseline; }
-  header .all { font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; font-size: 15px; font-weight: 600; }
-  .before { background: #FFF3DC; border: 1px solid #EED9AE; border-radius: 14px; padding: 12px 16px; margin: 16px 0 0; }
-  .before ul { margin: 4px 0 0; padding-left: 20px; }
-  .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
-  .card { text-decoration: none; color: var(--ink); }
-  .card img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 12px; display: block; }
-  .card span { display: block; margin-top: 6px; font-weight: 600; line-height: 1.3; }
-  .card small { color: var(--muted); }
-  footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
-  footer a { color: var(--muted); }
-  @media (min-width: 600px) { .cards { grid-template-columns: repeat(3, 1fr); } }
+:root{--forest:#1B3A2F;--forest2:#24493B;--cream:#FBF7F0;--cream2:#F3ECDF;--gold:#E9C98B;--gold-ink:#8C6A2F;
+--ink:#26251F;--muted:#6F6C61;--line:#E6DDCC;--white:#FFFDF8;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Noto Serif",serif;
+--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.65 var(--sans);-webkit-font-smoothing:antialiased;padding-bottom:84px}
+a{color:inherit}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.top{position:absolute;inset:0 0 auto 0;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:16px 20px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--cream);font:600 21px/1 var(--serif);letter-spacing:.3px}
+.brand img{width:34px;height:34px;border-radius:9px}
+.top .pillbtn{font:600 14px/1 var(--sans);color:var(--forest);background:var(--cream);padding:10px 15px;border-radius:999px;text-decoration:none}
+.hero{position:relative;min-height:88vh;min-height:88svh;display:flex;align-items:flex-end;color:var(--cream);background:var(--forest);overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,30,24,.55) 0%,rgba(15,30,24,0) 22%,rgba(15,30,24,0) 42%,rgba(15,30,24,.82) 78%,rgba(15,30,24,.94) 100%)}
+.hero .in{position:relative;z-index:2;width:100%;max-width:760px;margin:0 auto;padding:0 22px 34px}
+.tag{display:inline-block;background:var(--cream);color:var(--forest);font:700 12px/1 var(--sans);letter-spacing:1.6px;text-transform:uppercase;padding:9px 14px;border-radius:999px}
+h1{font:500 clamp(38px,9vw,60px)/1.05 var(--serif);margin:16px 0 10px;letter-spacing:-.3px}
+.benefit{color:var(--gold);font:400 19px/1.4 var(--serif);font-style:italic;margin:0 0 22px}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 18px;margin:0;padding:18px 0 0;border-top:1px solid rgba(233,201,139,.35);list-style:none}
+.facts li{display:flex;align-items:center;gap:9px;font-size:15px;color:#EDE6D8}
+.facts svg{color:var(--gold)}
+@media(min-width:620px){.facts{grid-template-columns:repeat(4,auto);justify-content:start}}
+main{max-width:760px;margin:0 auto;padding:0 22px}
+.intro{font:400 21px/1.55 var(--serif);margin:34px 0 18px}
+.jump{display:inline-flex;align-items:center;gap:8px;font:600 15px/1 var(--sans);color:var(--forest);text-decoration:none;border:1.5px solid var(--forest);padding:12px 18px;border-radius:999px}
+.note-box{margin:28px 0 0;background:var(--cream2);border-left:3px solid var(--gold);border-radius:4px 14px 14px 4px;padding:16px 20px}
+.note-box strong{display:block;font:600 13px/1.2 var(--sans);letter-spacing:1.4px;text-transform:uppercase;color:var(--gold-ink);margin-bottom:6px}
+.note-box p{margin:0}
+.sec{margin:52px 0 0}
+.eyebrow{font:700 12px/1 var(--sans);letter-spacing:2px;text-transform:uppercase;color:var(--gold-ink);margin:0 0 8px}
+h2{font:500 34px/1.15 var(--serif);color:var(--forest);margin:0 0 6px}
+.sub{color:var(--muted);font-size:15px;margin:0 0 18px}
+.ing{list-style:none;margin:0;padding:6px 0;background:var(--white);border:1px solid var(--line);border-radius:18px;box-shadow:0 1px 0 rgba(0,0,0,.02)}
+.ing li{display:flex;gap:14px;align-items:flex-start;padding:14px 20px;border-top:1px solid var(--line);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.ing li:first-child{border-top:0}
+.box{width:22px;height:22px;border:1.6px solid #BFB39C;border-radius:7px;margin-top:2px;display:grid;place-items:center;flex:none;transition:.15s}
+.box svg{width:15px;height:15px;stroke:var(--cream);stroke-width:2.4;opacity:0}
+.ing li.on .box{background:var(--forest);border-color:var(--forest)}
+.ing li.on .box svg{opacity:1}
+.ing li.on .item{text-decoration:line-through;color:var(--muted)}
+.item{flex:1}
+.item small{display:block;color:var(--muted);font-size:14px;line-height:1.45;margin-top:2px}
+.item em{display:block;font-style:normal;color:var(--gold-ink);font-size:14px;line-height:1.45;margin-top:4px}
+.qty{font-weight:650;white-space:nowrap;color:var(--forest)}
+.contains{color:var(--muted);font-size:14px;margin:12px 4px 0}
+.hint{display:flex;gap:12px;align-items:center;margin:16px 0 0;padding:14px 18px;border-radius:14px;background:var(--forest);color:#EDE6D8;font-size:15px;line-height:1.45;text-decoration:none}
+.hint b{color:var(--gold);font-weight:600}
+.hint svg{color:var(--gold)}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{position:relative;padding:0 0 30px 62px;counter-increment:s}
+.steps li:before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:-4px;font:500 34px/1 var(--serif);color:var(--gold-ink)}
+.steps li:after{content:"";position:absolute;left:20px;top:42px;bottom:10px;width:1px;background:var(--line)}
+.steps li:last-child:after{display:none}
+.steps p{margin:0}
+.flag{display:flex;gap:8px;align-items:flex-start;margin:10px 0 0;font-size:15px;line-height:1.5}
+.flag svg{width:18px;height:18px;margin-top:3px}
+.ready{color:var(--forest)} .ready svg{color:var(--forest)}
+.tip{color:var(--gold-ink)}
+.meta{display:inline-block;margin:8px 0 0;font-size:13px;font-weight:600;color:var(--muted);background:var(--cream2);padding:4px 10px;border-radius:999px}
+.faq details{border-top:1px solid var(--line);padding:4px 0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:16px 0;font:500 20px/1.35 var(--serif);color:var(--forest)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";font:300 26px/1 var(--sans);color:var(--gold-ink);transition:.2s}
+.faq details[open] summary:after{transform:rotate(45deg)}
+.faq p{margin:0 0 18px;color:#3E3C35}
+.app{margin:64px 0 0;background:var(--forest);color:var(--cream);border-radius:28px;overflow:hidden;display:grid}
+.app .txt{padding:34px 28px 10px}
+.app .eyebrow{color:var(--gold)}
+.app h2{color:var(--cream);font-size:32px}
+.app ul{list-style:none;padding:0;margin:18px 0 24px}
+.app li{display:flex;gap:10px;margin:0 0 10px;color:#E3DCCD;font-size:16px;line-height:1.45}
+.app li svg{color:var(--gold);margin-top:2px}
+.stores{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.store{display:inline-flex;align-items:center;gap:8px;background:var(--cream);color:var(--forest);font:700 15px/1 var(--sans);padding:13px 18px;border-radius:12px;text-decoration:none}
+.soon{color:var(--gold);font-size:13px;margin:10px 0 0}
+.app .shot{display:flex;justify-content:center;padding:14px 28px 34px}
+.app .shot img{width:min(280px,78%);height:auto;border-radius:22px;display:block;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+@media(min-width:700px){.app{grid-template-columns:1.25fr 1fr;align-items:center}.app .txt{padding:40px 10px 40px 40px}.app .shot{padding:40px 36px 40px 0}.app .shot img{width:100%}}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{text-decoration:none;color:var(--ink)}
+.card img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:16px;display:block}
+.card span{display:block;margin-top:9px;font:500 18px/1.25 var(--serif);color:var(--forest)}
+.card small{color:var(--muted);font-size:13px}
+@media(min-width:700px){.cards{grid-template-columns:repeat(4,1fr)}}
+footer{max-width:760px;margin:60px auto 0;padding:28px 22px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between}
+footer a{color:var(--muted)}
+.dock{position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:9;display:flex;align-items:center;gap:12px;max-width:560px;margin:0 auto;background:rgba(27,58,47,.97);color:var(--cream);border-radius:18px;padding:10px 10px 10px 14px;box-shadow:0 10px 30px rgba(15,30,24,.35);transform:translateY(140%);transition:transform .35s ease}
+.dock.show{transform:none}
+.dock img{width:38px;height:38px;border-radius:10px}
+.dock div{flex:1;font-size:14px;line-height:1.3}
+.dock b{display:block;font:600 16px/1.2 var(--serif)}
+.dock a{background:var(--gold);color:var(--forest);font:700 14px/1 var(--sans);padding:12px 16px;border-radius:12px;text-decoration:none;white-space:nowrap}
+@media print{.dock,.top .pillbtn,.app,.hint,.jump{display:none}body{padding:0}}
 </style>
 </head>
 <body>
-<main>
-<header><a href="../">Mangiamo</a> <a class="all" href="./">All recipes</a></header>
-<img class="hero" src="img/torta-sbrisolona.jpg" alt="Torta Sbrisolona" width="1024" height="1024">
+<section class="hero">
+<img src="img/torta-sbrisolona.jpg" alt="Torta Sbrisolona" width="1024" height="1024" fetchpriority="high">
+<div class="top"><a class="brand" href="../"><img src="../app/icon.png" alt="">Mangiamo</a><a class="pillbtn" href="../app/">Get the app</a></div>
+<div class="in">
+<span class="tag">Easy · For guests</span>
 <h1>Torta Sbrisolona</h1>
-<p class="facts">About 2 h · Serves 10 · Easy · 489 kcal per serving</p>
-<p>Mantua&#x27;s crumbly almond cake, made with cornmeal and butter rubbed into big crumbs. It is never sliced: you break it into pieces with your hands.</p>
-<div class="before"><strong>Before you start</strong><ul><li>Take the butter out of the fridge about 2 hours ahead so it is soft (or soften it for 20 seconds in the microwave).</li><li>Allow time for cooling: it needs at least 1 hour in the tin after baking before you slice it.</li></ul></div>
+<p class="benefit"></p>
+<ul class="facts"><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>About 2 h</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.3c2.6-.4 4.6 1.2 5 4.2"/></svg>Serves 10</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19V13M12 19V8M19 19V4"/></svg>Easy</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.2 1-3.7 2.3-4.9.2 1.5.9 2.4 1.9 2.9C10.8 8.2 11.2 5.3 12 3z"/></svg>489 kcal a serving</li></ul>
+</div>
+</section>
+<main>
+<p class="intro">Mantua&#x27;s crumbly almond cake, made with cornmeal and butter rubbed into big crumbs. It is never sliced: you break it into pieces with your hands.</p>
+<a class="jump" href="#recipe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>Jump to recipe</a>
+<div class="note-box"><strong>Before you start</strong><p>Take the butter out of the fridge about 2 hours ahead so it is soft (or soften it for 20 seconds in the microwave). Allow time for cooling: it needs at least 1 hour in the tin after baking before you slice it.</p></div><div class="note-box"><strong>Storage</strong><p>Keeps 1 week in an airtight tin.</p></div>
 
+<section class="sec" id="recipe">
+<p class="eyebrow">You will need</p>
 <h2>Ingredients</h2>
-<p class="muted">For 10 servings</p>
+<p class="sub">For 10 servings. Tap an ingredient to tick it off.</p>
 <ul class="ing">
-<li><span class="item">Plain flour (type 00)</span><span class="qty">200 g</span></li>
-<li><span class="item">Fine cornmeal<span class="note">fine polenta flour</span></span><span class="qty">200 g</span></li>
-<li><span class="item">Sugar</span><span class="qty">180 g</span></li>
-<li><span class="item">Almonds<span class="note">whole, with their skins</span></span><span class="qty">200 g</span></li>
-<li><span class="item">Butter<span class="note">soft, plus a little for the tin</span></span><span class="qty">200 g</span></li>
-<li><span class="item">Egg yolks</span><span class="qty">2</span></li>
-<li><span class="item">Lemon<span class="note">unwaxed, zest only</span></span><span class="qty">1</span></li>
-<li><span class="item">Salt<span class="note">a pinch</span></span><span class="qty"></span></li>
+<li><span class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span class="item">Plain flour (type 00)</span><span class="qty">200 g</span></li>
+<li><span class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span class="item">Fine cornmeal<small>fine polenta flour</small></span><span class="qty">200 g</span></li>
+<li><span class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span class="item">Sugar</span><span class="qty">180 g</span></li>
+<li><span class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span class="item">Almonds<small>whole, with their skins</small></span><span class="qty">200 g</span></li>
+<li><span class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span class="item">Butter<small>soft, plus a little for the tin</small></span><span class="qty">200 g</span></li>
+<li><span class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span class="item">Egg yolks</span><span class="qty">2</span></li>
+<li><span class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span class="item">Lemon<small>unwaxed, zest only</small></span><span class="qty">1</span></li>
+<li><span class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span class="item">Salt<small>a pinch</small></span><span class="qty"></span></li>
 </ul>
-<p class="muted">Contains: eggs, gluten, milk, tree nuts</p>
+<p class="contains">Contains: eggs, gluten, milk, tree nuts.</p>
+<a class="hint" href="../app/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.3c2.6-.4 4.6 1.2 5 4.2"/></svg><span>Cooking for more or fewer people? <b>In the Mangiamo app every amount changes with the number of servings.</b></span></a>
+</section>
 
+<section class="sec">
+<p class="eyebrow">Step by step</p>
 <h2>Method</h2>
+<p class="sub">8 steps · Includes about 1 hour to cool completely in the tin.</p>
 <ol class="steps">
-<li>Heat the oven to 180°C (no fan). Butter the tin. Chop the almonds roughly, into big pieces.<span class="tip">Tip: Most ovens need 10–15 minutes to heat up, so carry on with the next steps while it heats.</span></li>
-<li>In the large bowl, mix the flour, cornmeal, sugar and salt. Stir in the almonds.</li>
-<li>Make a hollow in the middle. Add the egg yolks, the finely grated lemon zest and the butter in small pieces.</li>
-<li>Work everything with your fingertips until the mixture turns into big, uneven crumbs.<span class="done">Ready when: There is no dry flour left, and the crumbs hold together when squeezed.</span><span class="tip">Tip: Do not knead it into a dough: crumbs are what make it crunchy.</span></li>
-<li>Scatter the crumbs into the tin and level them gently, without pressing down.</li>
-<li>Bake.<span class="done">Ready when: The top is deep golden and the edges are firm.</span></li>
-<li>Let it cool completely in the tin before opening it.<span class="done">Ready when: The cake is cold and crisp.</span><span class="tip">Tip: It is fragile while warm and firms up as it cools.</span></li>
-<li>Put it on a serving plate and break it into pieces with your hands.</li>
+<li><p>Heat the oven to 180°C (no fan). Butter the tin. Chop the almonds roughly, into big pieces.</p><div class="flag tip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><span>Most ovens need 10–15 minutes to heat up, so carry on with the next steps while it heats.</span></div></li>
+<li><p>In the large bowl, mix the flour, cornmeal, sugar and salt. Stir in the almonds.</p></li>
+<li><p>Make a hollow in the middle. Add the egg yolks, the finely grated lemon zest and the butter in small pieces.</p></li>
+<li><p>Work everything with your fingertips until the mixture turns into big, uneven crumbs.</p><span class="meta">about 4 min</span><div class="flag ready"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span><b>Ready when:</b> There is no dry flour left, and the crumbs hold together when squeezed.</span></div><div class="flag tip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><span>Do not knead it into a dough: crumbs are what make it crunchy.</span></div></li>
+<li><p>Scatter the crumbs into the tin and level them gently, without pressing down.</p></li>
+<li><p>Bake.</p><span class="meta">about 40 min · 180°C, no fan</span><div class="flag ready"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span><b>Ready when:</b> The top is deep golden and the edges are firm.</span></div></li>
+<li><p>Let it cool completely in the tin before opening it.</p><span class="meta">at least 1 h</span><div class="flag ready"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span><b>Ready when:</b> The cake is cold and crisp.</span></div><div class="flag tip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><span>It is fragile while warm and firms up as it cools.</span></div></li>
+<li><p>Put it on a serving plate and break it into pieces with your hands.</p></li>
 </ol>
-<p class="muted">In Mantua it is served with a small glass of grappa or sweet wine; zabaglione or coffee also go well.</p>
+</section>
+<section class="sec faq"><p class="eyebrow">Good to know</p><h2>Your questions</h2><details><summary>How long does it take?</summary><p>It takes about 2 h from start to finish. Includes about 1 hour to cool completely in the tin.</p></details><details><summary>How do I store it?</summary><p>Keeps 1 week in an airtight tin.</p></details><details><summary>How do I serve it?</summary><p>In Mantua it is served with a small glass of grappa or sweet wine; zabaglione or coffee also go well.</p></details><details><summary>Can I make it for more or fewer people?</summary><p>This recipe serves 10. In the Mangiamo app you choose the number of servings and every amount changes with it.</p></details></section>
 
 <section class="app">
+<div class="txt">
+<p class="eyebrow">1 of 479 recipes</p>
 <h2>Cook it step by step in Mangiamo</h2>
-<p>Choose how many people you cook for and every amount changes with it. Cook mode shows one step at a time, with timers and photos of how each step should look.</p>
-<a class="get" href="../app/">Get the Mangiamo app</a>
+<ul>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>One step at a time on your screen, with built-in timers</span></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Photos that show how each step should look</span></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Amounts that change with the number of servings</span></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>A pick for tonight in seconds, a week plan and one shopping list</span></li>
+</ul>
+<div class="stores"><a class="store" href="../app/">Get Mangiamo</a></div><p class="soon">Coming soon to the App Store and Google Play.</p>
+</div>
+<div class="shot"><img src="img/app-cook.jpg" alt="Cook mode in the Mangiamo app" loading="lazy" width="480" height="852"></div>
 </section>
-<h2>More Italian recipes</h2>
-<div class="cards"><a class="card" href="torta-al-limone-amalfi.html"><img src="img/torta-al-limone-amalfi.jpg" alt="Torta al Limone di Amalfi" loading="lazy"><span>Torta al Limone di Amalfi</span><small>About 1½ h</small></a><a class="card" href="panna-cotta.html"><img src="img/panna-cotta.jpg" alt="Panna cotta ai frutti di bosco" loading="lazy"><span>Panna cotta ai frutti di bosco</span><small>About 4 h 40 min</small></a><a class="card" href="brutti-ma-buoni.html"><img src="img/brutti-ma-buoni.jpg" alt="Brutti ma buoni" loading="lazy"><span>Brutti ma buoni</span><small>About 1 h 10 min</small></a><a class="card" href="beef-bistecca-fiorentina.html"><img src="img/beef-bistecca-fiorentina.jpg" alt="Bistecca alla Fiorentina" loading="lazy"><span>Bistecca alla Fiorentina</span><small>About 2½ h (30 min hands-on)</small></a></div>
-
-<footer>Mangiamo: Italian Recipes · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></footer>
+<section class="sec"><p class="eyebrow">Keep cooking</p><h2>More Italian recipes</h2><div class="cards"><a class="card" href="torta-al-limone-amalfi.html"><img src="img/torta-al-limone-amalfi.jpg" alt="Torta al Limone di Amalfi" loading="lazy"><span>Torta al Limone di Amalfi</span><small>About 1½ h</small></a><a class="card" href="panna-cotta.html"><img src="img/panna-cotta.jpg" alt="Panna cotta ai frutti di bosco" loading="lazy"><span>Panna cotta ai frutti di bosco</span><small>About 4 h 40 min</small></a><a class="card" href="brutti-ma-buoni.html"><img src="img/brutti-ma-buoni.jpg" alt="Brutti ma buoni" loading="lazy"><span>Brutti ma buoni</span><small>About 1 h 10 min</small></a><a class="card" href="cantucci.html"><img src="img/cantucci.jpg" alt="Cantucci" loading="lazy"><span>Cantucci</span><small>About 1 h 20 min</small></a></div></section>
 </main>
+<footer><span>© Mangiamo · Italian recipes, cooked step by step</span><span><a href="./">All recipes</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></span></footer>
+<div class="dock"><img src="../app/icon.png" alt=""><div><b>Cook it in Mangiamo</b>Step by step, with timers</div><a href="../app/">Get the app</a></div>
+<script>
+document.querySelectorAll('.ing li').forEach(function(li){li.addEventListener('click',function(){li.classList.toggle('on')})});
+(function(){var d=document.querySelector('.dock'),h=document.querySelector('.hero');if(!d||!h)return;
+function f(){d.classList.toggle('show',h.getBoundingClientRect().bottom<0)}addEventListener('scroll',f,{passive:true});f()})();
+</script>
 </body>
 </html>
