@@ -140,6 +140,15 @@ footer a{color:var(--muted)}
 @media(min-width:900px){main,footer{max-width:1080px}.cards{grid-template-columns:repeat(4,1fr)}}
 .contact{color:var(--muted);font-size:14px}
 </style>
+<style>
+.banner{position:relative;display:block;border-radius:22px;overflow:hidden;color:var(--cream);text-decoration:none;aspect-ratio:16/9;margin:0 0 8px}
+.banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.banner:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,30,24,.05) 30%,rgba(15,30,24,.9))}
+.banner div{position:absolute;left:22px;right:22px;bottom:20px;z-index:2}
+.banner small{display:block;color:var(--gold);font:700 12px/1 var(--sans);letter-spacing:1.6px;text-transform:uppercase;margin-bottom:8px}
+.banner b{display:block;font:500 clamp(26px,5vw,38px)/1.1 var(--serif)}
+@media(min-width:900px){.banner{aspect-ratio:21/8}}
+</style>
 </head>
 <body style="padding-bottom:0">
 <header class="band">
@@ -162,6 +171,8 @@ footer a{color:var(--muted)}
 <p class="sub">Swipe to see more.</p>
 <div class="strip"><img src="img/screens/1-margherita.jpg" alt="450+ real Italian recipes" loading="lazy" width="540" height="960"><img src="img/screens/2-today.jpg" alt="Dinner, decided in seconds" loading="lazy" width="540" height="960"><img src="img/screens/3-cook-step.jpg" alt="Cook it step by step" loading="lazy" width="540" height="960"><img src="img/screens/4-see-how.jpg" alt="See how it should look" loading="lazy" width="540" height="960"><img src="img/screens/5-fridge.jpg" alt="Cook from your fridge" loading="lazy" width="540" height="960"><img src="img/screens/6-week-plan.jpg" alt="Your week, planned" loading="lazy" width="540" height="960"></div>
 </section>
+
+<section class="sec"><a class="banner" href="recipes/italian-christmas-desserts.html"><img src="recipes/img/salame-di-cioccolato.jpg" alt="" loading="lazy"><div><small>Holiday collection</small><b>10 Italian Christmas Desserts to Make at Home</b></div></a></section>
 
 <section class="sec">
 <p class="eyebrow">Free on this site</p>
