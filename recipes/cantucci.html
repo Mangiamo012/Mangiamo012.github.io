@@ -148,6 +148,13 @@ h2{font:500 34px/1.15 var(--serif);color:var(--forest);margin:0 0 6px}
 .item em{display:block;font-style:normal;color:var(--gold-ink);font-size:14px;line-height:1.45;margin-top:4px}
 .qty{font-weight:650;white-space:nowrap;color:var(--forest)}
 .contains{color:var(--muted);font-size:14px;margin:12px 4px 0}
+.cookcard{display:grid;grid-template-columns:86px 1fr;gap:18px;align-items:center;margin:22px 0 30px;padding:14px 20px 14px 14px;border-radius:20px;background:var(--forest);color:#E3DCCD;text-decoration:none;box-shadow:0 14px 34px -20px rgba(27,58,47,.7)}
+.cookcard img{width:86px;height:124px;object-fit:cover;object-position:50% 100%;border-radius:12px;border:1.5px solid rgba(233,201,139,.45)}
+.cookcard small{display:block;font:700 11px/1 var(--sans);letter-spacing:1.8px;text-transform:uppercase;color:var(--gold);margin-bottom:7px}
+.cookcard b{display:block;font:500 23px/1.15 var(--serif);color:var(--cream);margin-bottom:5px}
+.cookcard span{display:block;font-size:14.5px;line-height:1.45}
+.cookcard em{display:inline-block;margin-top:9px;font-style:normal;font-weight:700;font-size:14px;color:var(--gold)}
+@media(min-width:760px){.cookcard{grid-template-columns:96px 1fr;padding:16px 26px 16px 16px}.cookcard img{width:96px;height:138px}}
 .hint{display:flex;gap:12px;align-items:center;margin:16px 0 0;padding:14px 18px;border-radius:14px;background:var(--forest);color:#EDE6D8;font-size:15px;line-height:1.45;text-decoration:none}
 .hint b{color:var(--gold);font-weight:600}
 .hint svg{color:var(--gold)}
@@ -238,6 +245,7 @@ footer a{color:var(--muted)}
 <p class="eyebrow">Step by step</p>
 <h2>Method</h2>
 <p class="sub">9 steps · Includes cooling.</p>
+<a class="cookcard" href="../app/"><img src="img/app-cook.jpg" alt="Cook mode in the Mangiamo app" loading="lazy" width="480" height="852"><div><small>Cooking this now?</small><b>Open it in cook mode</b><span>One step at a time on your screen, with built-in timers and photos of the key steps.</span><em>Try it free for 7 days on the App Store &rarr;</em></div></a>
 <ol class="steps">
 <li><p>Heat the oven to 190°C (no fan) and line the tray with baking paper.</p><div class="flag tip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><span>Most ovens need 10–15 minutes to heat up, so carry on with the next steps while it heats.</span></div></li>
 <li><p>Whisk the eggs and sugar briefly in the bowl with the electric whisk.</p><span class="meta">about 1 min</span><div class="flag ready"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span><b>Ready when:</b> Just mixed together.</span></div></li>
@@ -258,7 +266,7 @@ footer a{color:var(--muted)}
 <h2>Cook it step by step in Mangiamo</h2>
 <ul>
 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>One step at a time on your screen, with built-in timers</span></li>
-<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Photos that show how each step should look</span></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Photos that show how the key steps should look</span></li>
 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Amounts that change with the number of servings</span></li>
 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>A pick for tonight in seconds, a week plan and one shopping list</span></li>
 </ul>
