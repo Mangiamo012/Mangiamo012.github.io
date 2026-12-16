@@ -166,12 +166,18 @@ footer a{color:var(--muted)}
 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Amounts that change with the number of guests</span></li>
 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Plan the week and get one shopping list</span></li>
 </ul>
-<div class="stores"><a class="store" href="https://apps.apple.com/app/id6834741731">Download on the App Store</a></div><p class="soon">Coming soon to Google Play.</p>
+<div class="stores"><a class="store" href="https://apps.apple.com/app/apple-store/id6834741731?pt=129778288&amp;ct=site&amp;mt=8">Download on the App Store</a></div><p class="soon">Coming soon to Google Play.</p>
 </div>
 <div class="shot"><img src="img/app-cook.jpg" alt="Cook mode in the Mangiamo app" loading="lazy" width="480" height="852"></div>
 </section>
 </main>
 <footer><span>© Mangiamo · Italian recipes, cooked step by step</span><span><a href="./">All recipes</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></span></footer>
 <div class="dock show"><img src="../app/icon.png" alt=""><div><b>Cook it in Mangiamo</b>Step by step, with timers</div><a href="../app/">Get the app</a></div>
+<script>
+(function(){var m=/[?&]from=(pinterest|instagram|tiktok|youtube)\b/.exec(location.search),r=document.referrer,
+c=m?m[1]:/pinterest\./.test(r)?'pinterest':/\bgoogle\./.test(r)?'google':/instagram\./.test(r)?'instagram':'site';
+document.querySelectorAll('a[href*="apps.apple.com"]').forEach(function(a){a.href=a.href.replace('ct=site','ct='+c)});
+document.querySelectorAll('a[href$="app/"]').forEach(function(a){a.href+='?from='+c})})();
+</script>
 </body>
 </html>

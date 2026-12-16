@@ -336,7 +336,7 @@ footer a{color:var(--muted)}
 <li id="step-12"><p>Take off the foil and bake again.</p><span class="meta">about 15 min · 230°C</span><div class="flag ready"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span><b>Ready when:</b> The cheese on top is golden.</span></div></li>
 <li id="step-13"><p>Let the dish stand while you heat the rest of the marinara in the small saucepan. Serve it on the side.</p><span class="meta">10 min · medium heat</span></li>
 </ol>
-
+<a class="guidelink" href="how-to-fix-lumpy-bechamel.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><span>Guide: <b>How to Fix a Lumpy Béchamel</b></span></a>
 </section>
 <section class="sec faq"><p class="eyebrow">Good to know</p><h2>Your questions</h2><details><summary>How long does it take?</summary><p>It takes about 1 h 25 min from start to finish.</p></details><details><summary>How do I store it?</summary><p>Keeps 3 days in the fridge. You can also assemble the dish a day ahead, cover and chill, then bake.</p></details><details><summary>How do I serve it?</summary><p>Serve 2 rolls per person with a green salad.</p></details><details><summary>Can I make it for more or fewer people?</summary><p>This recipe serves 6. In the Mangiamo app you choose the number of servings and every amount changes with it.</p></details></section>
 
@@ -350,7 +350,7 @@ footer a{color:var(--muted)}
 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Amounts that change with the number of servings</span></li>
 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>A pick for tonight in seconds, a week plan and one shopping list</span></li>
 </ul>
-<div class="stores"><a class="store" href="https://apps.apple.com/app/id6834741731">Download on the App Store</a></div><p class="soon">Coming soon to Google Play.</p>
+<div class="stores"><a class="store" href="https://apps.apple.com/app/apple-store/id6834741731?pt=129778288&amp;ct=site&amp;mt=8">Download on the App Store</a></div><p class="soon">Coming soon to Google Play.</p>
 </div>
 <div class="shot"><img src="img/app-cook.jpg" alt="Cook mode in the Mangiamo app" loading="lazy" width="480" height="852"></div>
 </section>
@@ -362,6 +362,12 @@ footer a{color:var(--muted)}
 document.querySelectorAll('.ing li').forEach(function(li){li.addEventListener('click',function(){li.classList.toggle('on')})});
 (function(){var d=document.querySelector('.dock'),h=document.querySelector('.hero');if(!d||!h)return;
 function f(){d.classList.toggle('show',h.getBoundingClientRect().bottom<0)}addEventListener('scroll',f,{passive:true});f()})();
+</script>
+<script>
+(function(){var m=/[?&]from=(pinterest|instagram|tiktok|youtube)\b/.exec(location.search),r=document.referrer,
+c=m?m[1]:/pinterest\./.test(r)?'pinterest':/\bgoogle\./.test(r)?'google':/instagram\./.test(r)?'instagram':'site';
+document.querySelectorAll('a[href*="apps.apple.com"]').forEach(function(a){a.href=a.href.replace('ct=site','ct='+c)});
+document.querySelectorAll('a[href$="app/"]').forEach(function(a){a.href+='?from='+c})})();
 </script>
 </body>
 </html>

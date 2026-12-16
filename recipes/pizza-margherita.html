@@ -364,7 +364,7 @@ footer a{color:var(--muted)}
 <li id="step-16"><p>Slide the pizza onto a board, add a few basil leaves and about 1 teaspoon of olive oil, and serve hot.</p></li>
 <li id="step-17"><p>Shape, top and bake the other two pizzas the same way.</p></li>
 </ol>
-
+<a class="guidelink" href="how-to-know-when-pizza-dough-is-ready.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><span>Guide: <b>How to Know When Pizza Dough Is Ready</b></span></a>
 </section>
 <section class="sec faq"><p class="eyebrow">Good to know</p><h2>Your questions</h2><details><summary>How long does it take?</summary><p>It takes about 8 h (50 min hands-on) from start to finish.</p></details><details><summary>How do I store it?</summary><p>Best eaten hot. Leftover pizza keeps in the fridge for 1 day; warm it in a hot pan or oven. Unbaked dough balls keep in a closed container in the fridge for 1 day.</p></details><details><summary>What can I use instead of durum wheat semolina?</summary><p>Use fine semolina (semolina flour); for dusting, plain flour works too.</p></details><details><summary>How do I serve it?</summary><p>One serving here is a whole pizza (about 28 cm), so the calories are for the whole pizza. For a lighter meal, share one between two and add a green salad.</p></details><details><summary>Can I make it for more or fewer people?</summary><p>This recipe makes 3 pizzas (28 cm). In the Mangiamo app you choose the number of servings and every amount changes with it.</p></details></section>
 
@@ -378,7 +378,7 @@ footer a{color:var(--muted)}
 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Amounts that change with the number of servings</span></li>
 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>A pick for tonight in seconds, a week plan and one shopping list</span></li>
 </ul>
-<div class="stores"><a class="store" href="https://apps.apple.com/app/id6834741731">Download on the App Store</a></div><p class="soon">Coming soon to Google Play.</p>
+<div class="stores"><a class="store" href="https://apps.apple.com/app/apple-store/id6834741731?pt=129778288&amp;ct=site&amp;mt=8">Download on the App Store</a></div><p class="soon">Coming soon to Google Play.</p>
 </div>
 <div class="shot"><img src="img/app-cook.jpg" alt="Cook mode in the Mangiamo app" loading="lazy" width="480" height="852"></div>
 </section>
@@ -390,6 +390,12 @@ footer a{color:var(--muted)}
 document.querySelectorAll('.ing li').forEach(function(li){li.addEventListener('click',function(){li.classList.toggle('on')})});
 (function(){var d=document.querySelector('.dock'),h=document.querySelector('.hero');if(!d||!h)return;
 function f(){d.classList.toggle('show',h.getBoundingClientRect().bottom<0)}addEventListener('scroll',f,{passive:true});f()})();
+</script>
+<script>
+(function(){var m=/[?&]from=(pinterest|instagram|tiktok|youtube)\b/.exec(location.search),r=document.referrer,
+c=m?m[1]:/pinterest\./.test(r)?'pinterest':/\bgoogle\./.test(r)?'google':/instagram\./.test(r)?'instagram':'site';
+document.querySelectorAll('a[href*="apps.apple.com"]').forEach(function(a){a.href=a.href.replace('ct=site','ct='+c)});
+document.querySelectorAll('a[href$="app/"]').forEach(function(a){a.href+='?from='+c})})();
 </script>
 </body>
 </html>

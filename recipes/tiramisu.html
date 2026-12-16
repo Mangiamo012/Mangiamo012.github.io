@@ -272,7 +272,7 @@ footer a{color:var(--muted)}
 <li id="step-7"><p>Make a second layer of dipped savoiardi and cover it with the rest of the cream.</p></li>
 <li id="step-8"><p>Dust generously with cocoa through the sieve and chill.</p><span class="meta">at least 3 h · fridge</span><div class="flag ready"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span><b>Ready when:</b> It has set: a spoon cuts a clean edge.</span></div></li>
 </ol>
-
+<a class="guidelink" href="tiramisu-how-long-to-set-and-keep.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><span>Guide: <b>Tiramisù: How Long to Set, How Long It Keeps, and Why It Goes Soggy</b></span></a>
 </section>
 <section class="sec faq"><p class="eyebrow">Good to know</p><h2>Your questions</h2><details><summary>Does this tiramisù have raw eggs?</summary><p>No. The cream is just mascarpone and whipped cream with icing sugar, so there are no raw eggs and nothing to cook. The savoiardi themselves are made with egg, so the dessert is not egg-free.</p></details><details><summary>Can I make it the day before?</summary><p>Yes. It needs at least 3 hours in the fridge to set, and it keeps for 2 days, covered.</p></details><details><summary>How do I stop the savoiardi going soggy?</summary><p>Dip each one for just a second on each side. Too long in the coffee and they fall apart in the dish.</p></details><details><summary>What if I can&#x27;t find mascarpone?</summary><p>Beat full-fat cream cheese with a little double cream, 4 parts to 1, until smooth.</p></details><details><summary>Is it OK for children?</summary><p>It has coffee in it, so it is not ideal for young children.</p></details></section>
 
@@ -286,7 +286,7 @@ footer a{color:var(--muted)}
 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Amounts that change with the number of servings</span></li>
 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>A pick for tonight in seconds, a week plan and one shopping list</span></li>
 </ul>
-<div class="stores"><a class="store" href="https://apps.apple.com/app/id6834741731">Download on the App Store</a></div><p class="soon">Coming soon to Google Play.</p>
+<div class="stores"><a class="store" href="https://apps.apple.com/app/apple-store/id6834741731?pt=129778288&amp;ct=site&amp;mt=8">Download on the App Store</a></div><p class="soon">Coming soon to Google Play.</p>
 </div>
 <div class="shot"><img src="img/app-cook.jpg" alt="Cook mode in the Mangiamo app" loading="lazy" width="480" height="852"></div>
 </section>
@@ -298,6 +298,12 @@ footer a{color:var(--muted)}
 document.querySelectorAll('.ing li').forEach(function(li){li.addEventListener('click',function(){li.classList.toggle('on')})});
 (function(){var d=document.querySelector('.dock'),h=document.querySelector('.hero');if(!d||!h)return;
 function f(){d.classList.toggle('show',h.getBoundingClientRect().bottom<0)}addEventListener('scroll',f,{passive:true});f()})();
+</script>
+<script>
+(function(){var m=/[?&]from=(pinterest|instagram|tiktok|youtube)\b/.exec(location.search),r=document.referrer,
+c=m?m[1]:/pinterest\./.test(r)?'pinterest':/\bgoogle\./.test(r)?'google':/instagram\./.test(r)?'instagram':'site';
+document.querySelectorAll('a[href*="apps.apple.com"]').forEach(function(a){a.href=a.href.replace('ct=site','ct='+c)});
+document.querySelectorAll('a[href$="app/"]').forEach(function(a){a.href+='?from='+c})})();
 </script>
 </body>
 </html>
